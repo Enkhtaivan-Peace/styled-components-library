@@ -24,7 +24,7 @@ export const Row = styled.div`
   height: ${({ height }) => (height ? height : "auto")};
   max-height: ${({ maxHeight }) => (maxHeight ? maxHeight : "auto")};
   min-height: ${({ minHeight }) => (minHeight ? minHeight : "auto")};
-  flex-wrap: ${({ wrap }) => (wrap ? wrap : "")};
+  flex-wrap: ${({ wrap }) => (wrap ? "wrap" : "")};
 `;
 
 export const Column = styled.div`
@@ -53,7 +53,6 @@ export const MainPages = styled(Fixed)`
   left: 200px;
   padding: 10px;
   width: calc(100% - 200px);
-  /* height: calc(100vh- 42px); */
   height: 100vh;
   overflow-y: scroll;
 `;

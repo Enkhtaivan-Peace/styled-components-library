@@ -21,6 +21,29 @@ export const TextColor = css`
   }};
 `;
 
+export const BtnTextColor = css`
+  color: ${(props) => {
+    switch (props.variant) {
+      case "primary":
+        return "#f1f1f1";
+      case "secondary":
+        return "#f1f1f1";
+      case "success":
+        return "#f1f1f1";
+      case "info":
+        return "#f1f1f1";
+      case "warning":
+        return "green";
+      case "danger":
+        return "#f1f1f1";
+      case "disabled":
+        return "grey";
+      default:
+        return "#f1f1f1";
+    }
+  }};
+`;
+
 export const BorderColor = css`
   border-color: ${(props) => {
     switch (props.variant) {
@@ -37,7 +60,7 @@ export const BorderColor = css`
       case "danger":
         return "red";
       default:
-        return "tomato";
+        return "grey";
     }
   }};
 `;
@@ -57,8 +80,37 @@ export const BgColor = css`
         return "yellow";
       case "danger":
         return "red";
+      case "disabled":
+        return "#f1f1f1";
       default:
-        return "white";
+        return "grey";
     }
   }};
+`;
+
+export const BgBtnHoverColor = css`
+  background-color: ${(props) => {
+    switch (props.variant) {
+      case "primary":
+        return "#e59ab3";
+      case "secondary":
+        return "#ff7d66";
+      case "success":
+        return " #00b300";
+      case "info":
+        return "#4d4dff";
+      case "warning":
+        return "#ffff99";
+      case "danger":
+        return "#ff8080";
+      case "disabled":
+        return "none";
+      default:
+        return "grey";
+    }
+  }};
+`;
+
+export const FontSize = css`
+  font-size: var(--font-size);
 `;
