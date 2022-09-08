@@ -24,7 +24,7 @@ export const Row = styled.div`
   height: ${({ height }) => (height ? height : "auto")};
   max-height: ${({ maxHeight }) => (maxHeight ? maxHeight : "auto")};
   min-height: ${({ minHeight }) => (minHeight ? minHeight : "auto")};
-  flex-wrap: ${({ wrap }) => (wrap ? "wrap" : "")};
+  flex-wrap: ${({ wrap }) => (wrap ? "wrap" : "no-wrap")};
 `;
 
 export const Column = styled.div`
@@ -48,11 +48,13 @@ export const Fixed = styled.div`
   position: fixed;
 `;
 
-export const MainPages = styled(Fixed)`
+export const MainPages = styled.main`
   top: 42px;
   left: 200px;
-  padding: 10px;
-  width: calc(100% - 200px);
+  padding-top: 50px;
+  padding-left: 220px;
+  padding-bottom: 32px;
+  width: 100%;
   height: 100vh;
   overflow-y: scroll;
 `;

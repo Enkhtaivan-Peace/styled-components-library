@@ -1,6 +1,6 @@
 import React from "react";
-import Button from "components/ui/Button";
-import { Column, Row } from "styles/layout";
+import Button, { ElegantBtn } from "components/ui/Button";
+import { Row } from "styles/layout";
 
 export const ButtonPage = () => {
   return (
@@ -26,6 +26,10 @@ export const ButtonPage = () => {
         <Button text="danger" variant="danger" />
         <Button text="disabled" variant="disabled" />
         <Button text="default" />
+      </Row>
+      <div>Elegant Buttons:</div>
+      <Row>
+        <ElegantBtn text="elegant" />
       </Row>
     </>
   );

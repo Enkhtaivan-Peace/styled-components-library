@@ -1,4 +1,4 @@
-import styled from "styled-components";
+import styled, { css } from "styled-components";
 import {
   TextColor,
   BorderColor,
@@ -9,6 +9,7 @@ import {
 } from "./styledFunctions";
 
 export const ButtonCss = styled.button`
+  position: relative;
   max-width: 600px;
   padding: var(--space-sm) var(--space-md);
   border: 2px solid;
@@ -34,4 +35,107 @@ export const BgBtnCss = styled(ButtonCss)`
   &:hover {
     ${BgBtnHoverColor}
   }
+`;
+
+export const ElegantBtnCss = styled(ButtonCss)`
+  ${FontSize}
+  ${TextColor}
+  ${BorderColor}
+  background: none;
+  overflow: hidden;
+  /* ${BorderColor} */
+  &:before {
+    background: grey;
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: -1;
+    transition: all 0.6s ease;
+    width: 100%;
+    height: 0%;
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+  &:hover:before {
+    height: 500%;
+  }
+  &:hover {
+    color: #fff;
+  }
+`;
+
+export const TitleCss = styled.h4`
+  ${(props) =>
+    props.xs &&
+    css`
+      font-size: var(--font-size-xs);
+    `}
+  ${(props) =>
+    props.sm &&
+    css`
+      font-size: var(--font-size-sm);
+    `}
+  ${(props) =>
+    props.md &&
+    css`
+      font-size: var(--font-size-default);
+    `}
+  ${(props) =>
+    props.lg &&
+    css`
+      font-size: var(--font-size-lg);
+    `}
+  ${(props) =>
+    props.xl &&
+    css`
+      font-size: var(--font-size-xl);
+    `}
+  ${(props) =>
+    props.xxl &&
+    css`
+      font-size: var(--font-size-xxl);
+    `}
+  ${(props) =>
+    props.xxxl &&
+    css`
+      font-size: var(--font-size-xxxl);
+    `}
+  font-style: ${({ italic }) => (italic ? "italic" : "initial")};
+  /* color: ${({ color }) => (color ? color : "initial")}; */
+  ${TextColor}
+`;
+
+export const TextCss = styled.p`
+  ${(props) =>
+    props.xs &&
+    css`
+      font-size: var(--font-size-xs);
+    `}
+  ${(props) =>
+    props.sm &&
+    css`
+      font-size: var(--font-size-sm);
+    `}
+  ${(props) =>
+    props.md &&
+    css`
+      font-size: var(--font-size-default);
+    `}
+  ${(props) =>
+    props.lg &&
+    css`
+      font-size: var(--font-size-lg);
+    `}
+   ${(props) =>
+    props.fontSize &&
+    css`
+      font-size: ${props.fontSize}px;
+    `}
+    /* color: ${({ color }) => (color ? color : "initial")}; */
+     ${TextColor}
+  font-style: ${({ italic }) => (italic ? "italic" : "initial")};
+`;
+
+export const LabelCss = styled.label`
+  ${TextColor}
 `;

@@ -4,9 +4,9 @@ import styled from "styled-components";
 
 const Foot = styled(Fixed)`
   bottom: 0;
-  left: 200px;
-  width: calc(100% - 216px);
+  width: calc(100% - 215px);
   padding: 5px 20px;
+  margin-left: -20px;
   background: #e8d297;
 `;
 const Footer = () => {

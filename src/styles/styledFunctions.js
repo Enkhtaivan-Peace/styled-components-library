@@ -112,5 +112,5 @@ export const BgBtnHoverColor = css`
 `;
 
 export const FontSize = css`
-  font-size: var(--font-size);
+  font-size: var(--font-size-default);
 `;

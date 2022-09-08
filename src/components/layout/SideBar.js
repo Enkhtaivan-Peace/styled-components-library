@@ -4,7 +4,7 @@ import styled from "styled-components";
 import Menu from "../menu";
 const Sidebar = styled(Fixed)`
   width: 200px;
-  top: 42px;
+  top: 40px;
   height: calc(100vh - 42px);
   background: #e8d297;
 `;

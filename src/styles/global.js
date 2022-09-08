@@ -3,7 +3,27 @@ import "../assets/fonts/font-face.css";
 const GlobalStyle = createGlobalStyle`
     :root{
          // 480px - 1280px -ийн хооронд fluid 
-        --font-size:clamp(0.5rem, 0.2rem + 1vw, 1rem); // min: 8px max:16px
+        //font-family
+        --font-bold: "NotoSansBold";
+        --font-semi-bold: "NotoSansSemiBold";
+        --font-extra-bold: "NotoSansExtraBold";
+        --font-light: "NotoSansLight";
+        --font-extra-light: "NotoSansExtraLight";
+        --font-medium: "NotoSansMedium";
+        --font-regular: "NotoSansRegular";
+        --font-thin: "NotoSansThin";
+        --font-thin-italic: "NotoSansThinItalic";
+
+        
+         //font-size
+        --font-size-xs:clamp(0.5rem, 0.35rem + 0.5vw, 0.75rem); // min:8px max: 12px;
+        --font-size-sm:clamp(0.5625rem, 0.375rem + 0.625vw, 0.875rem); // min:9px max: 14px;  
+        --font-size-default:clamp(0.625rem, 0.4rem + 0.75vw, 1rem); // min: 10px max:16px
+        --font-size-lg:clamp(0.75rem, 0.525rem + 0.75vw, 1.125rem); // min: 12px max:18px
+        --font-size-xl:clamp(0.875rem, 0.65rem + 0.75vw, 1.25rem); // min: 14px max:20px
+        --font-size-xxl:clamp(1rem, 0.775rem + 0.75vw, 1.375rem); // min: 16px max:22px
+        --font-size-xxxl:clamp(1.125rem, 0.9rem + 0.75vw, 1.5rem); // min: 18px max:24px
+
         --space-sm: clamp(0.3125rem, 0.125rem + 0.625vw, 0.625rem); //min: 5px max:10px;
         --space-md: clamp(0.625rem, 0.25rem + 1.25vw, 1.25rem); // min-10px max-20px
         --transition: .3s;  
@@ -14,8 +34,8 @@ const GlobalStyle = createGlobalStyle`
         box-sizing: border-box;
     }
     body{
-       font-family: "NotoSansRegular";
-       font-size: var(--font-size);
+       font-family: var(--font-regular);
+       font-size: var(--font-size-default);
     }
     a{
         text-decoration: none;

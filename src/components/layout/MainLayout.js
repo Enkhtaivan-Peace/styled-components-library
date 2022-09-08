@@ -8,8 +8,10 @@ const MainLayout = ({ children }) => {
     <Container>
       <Header />
       <SideBar />
-      <MainPages>{children}</MainPages>
-      <Footer />
+      <MainPages>
+        {children}
+        <Footer />
+      </MainPages>
     </Container>
   );
 };
