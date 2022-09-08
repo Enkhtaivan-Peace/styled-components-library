@@ -15,6 +15,8 @@ export const TextColor = css`
         return "yellow";
       case "danger":
         return "red";
+      case "disabled":
+        return "#f1f1f1";
       default:
         return "grey";
     }
@@ -59,6 +61,8 @@ export const BorderColor = css`
         return "yellow";
       case "danger":
         return "red";
+      case "disabled":
+        return "#f1f1f1";
       default:
         return "grey";
     }
@@ -113,4 +117,103 @@ export const BgBtnHoverColor = css`
 
 export const FontSize = css`
   font-size: var(--font-size-default);
+`;
+
+export const CalcColumns540 = css`
+  grid-template-columns: repeat(
+    ${({ childElements }) => {
+      switch (childElements) {
+        case 12:
+          return childElements / 6;
+        case 10:
+          return childElements / 5;
+        case 8:
+          return childElements / 4;
+        case 6:
+          return childElements / 3;
+        case 4:
+          return childElements / 2;
+        default:
+          return childElements;
+      }
+    }},
+    1fr
+  );
+`;
+export const CalcColumns768 = css`
+  grid-template-columns: repeat(
+    ${({ childElements }) => {
+      switch (childElements) {
+        case 12:
+          return childElements / 3;
+        case 10:
+          return childElements / 2;
+        case 8:
+          return childElements / 2;
+        case 6:
+          return childElements / 3;
+        case 4:
+          return childElements / 2;
+        default:
+          return childElements;
+      }
+    }},
+    1fr
+  );
+`;
+
+export const CalcColumns960 = css`
+  grid-template-columns: repeat(
+    ${({ childElements }) => {
+      switch (childElements) {
+        case 12:
+          return childElements / 2;
+        case 10:
+          return childElements / 2;
+        case 8:
+          return childElements / 2;
+        case 6:
+          return childElements / 2;
+        case 4:
+          return childElements;
+        default:
+          return childElements;
+      }
+    }},
+    1fr
+  );
+`;
+export const CalcColumns1180 = css`
+  grid-template-columns: repeat(
+    ${({ childElements }) => {
+      switch (childElements) {
+        case 12:
+          return childElements / 1.5;
+        case 10:
+          return childElements / 1.5;
+        case 8:
+          return childElements / 1;
+        case 6:
+          return childElements / 2;
+        case 4:
+          return childElements;
+        default:
+          return childElements;
+      }
+    }},
+    1fr
+  );
+`;
+export const CalcColumns1300 = css`
+  grid-template-columns: repeat(
+    ${({ childElements }) => {
+      switch (childElements) {
+        case 12:
+          return childElements;
+        default:
+          return childElements;
+      }
+    }},
+    1fr
+  );
 `;

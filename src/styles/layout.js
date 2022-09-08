@@ -1,5 +1,11 @@
 import styled from "styled-components";
-
+import {
+  CalcColumns540,
+  CalcColumns768,
+  CalcColumns960,
+  CalcColumns1180,
+  CalcColumns1300,
+} from "./styledFunctions";
 export const Container = styled.div`
   width: 100%;
   position: relative;
@@ -52,9 +58,31 @@ export const MainPages = styled.main`
   top: 42px;
   left: 200px;
   padding-top: 50px;
-  padding-left: 220px;
+  padding-left: 210px;
+  padding-right: 10px;
   padding-bottom: 32px;
   width: 100%;
   height: 100vh;
   overflow-y: scroll;
+`;
+
+export const GridCss = styled.div`
+  display: grid;
+  gap: ${({ gap }) => (gap ? gap : "0")}px;
+  grid-template-columns: repeat(1, 1fr);
+  @media (min-width: 540px) {
+    ${CalcColumns540}
+  }
+  @media (min-width: 768px) {
+    ${CalcColumns768}
+  }
+  @media (min-width: 960px) {
+    ${CalcColumns960}
+  }
+  @media (min-width: 1180px) {
+    ${CalcColumns1180}
+  }
+  @media (min-width: 1300px) {
+    ${CalcColumns1300}
+  }
 `;
