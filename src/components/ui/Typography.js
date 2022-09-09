@@ -1,5 +1,5 @@
 import React from "react";
-import { TitleCss, TextCss, LabelCss } from "styles/common";
+import { TitleCss, TextCss, LabelCss } from "styles/elements";
 
 export const Title = ({
   variant,

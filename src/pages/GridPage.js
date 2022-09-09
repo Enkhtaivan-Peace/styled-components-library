@@ -1,8 +1,8 @@
 import React from "react";
 import Grid from "components/ui/Grid";
 import Box from "components/ui/Box";
-import { Column } from "styles/layout";
 import { Title } from "components/ui/Typography";
+import { Absolute, Center, Container, Parent } from "styles/layout";
 const GridPage = () => {
   return (
     <>
@@ -66,6 +66,27 @@ const GridPage = () => {
         <Box />
         <Box />
       </Grid>
+
+      <Container>
+        <Title text="Centering Items using margin" />
+        <Center>
+          <Box />
+        </Center>
+      </Container>
+
+      <Container>
+        <Title text="Centering Items using absolute" />
+        <Absolute center pos={{ t: 60, l: 0 }}>
+          <Box />
+        </Absolute>
+      </Container>
+
+      <Container>
+        <Title text="Absolute element" />
+        <Absolute pos={{ t: 60, l: 20 }}>
+          <Box />
+        </Absolute>
+      </Container>
     </>
   );
 };

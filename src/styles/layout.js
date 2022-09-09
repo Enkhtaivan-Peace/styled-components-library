@@ -1,4 +1,4 @@
-import styled from "styled-components";
+import styled, { css } from "styled-components";
 import {
   CalcColumns540,
   CalcColumns768,
@@ -85,4 +85,47 @@ export const GridCss = styled.div`
   @media (min-width: 1300px) {
     ${CalcColumns1300}
   }
+`;
+export const Parent = styled.div`
+  width: 600px;
+  background: teal;
+`;
+// parent нь width - тэй байх ёстой
+export const Center = styled.div`
+  width: ${({ width }) => (width ? width : "100")}px;
+  margin: 0 auto;
+`;
+
+export const FCenter = styled.div`
+  display: flex;
+  flex-direction: ${({ column }) => (column ? "column" : "row")};
+  align-items: center;
+  justify-content: center;
+  gap: ${({ gap }) => (gap ? gap : "0")}px;
+`;
+
+export const Absolute = styled.div`
+  position: absolute;
+  ${({ pos }) => {
+    return (
+      pos &&
+      css`
+        top: ${pos && pos.t}px;
+        left: ${pos && pos.l}px;
+      `
+    );
+  }};
+  ${({ center, pos }) => {
+    return (
+      center &&
+      css`
+        inset: 0;
+        margin: auto;
+        width: 100px;
+        height: 100px;
+        top: ${pos && pos.t}px;
+        left: ${pos && pos.l}px;
+      `
+    );
+  }};
 `;
