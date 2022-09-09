@@ -19,12 +19,14 @@ export const CreateModal = () => {
       icon={<FcAddDatabase size={"md"} />}
       actions={[
         <Button
+          key="modal-btn-success"
           text="confirm"
           outline
           variant="primary"
           onClick={handleModalToggle}
         />,
         <Button
+          key="modal-btn-cancel"
           text="cancel"
           outline
           variant="primary"

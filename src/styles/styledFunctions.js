@@ -1,21 +1,21 @@
 import { css } from "styled-components";
-
+import { Variant, Size } from "./styleTypes";
 export const TextColor = css`
   color: ${(props) => {
     switch (props.variant) {
-      case "primary":
+      case Variant.PRIMARY:
         return "palevioletred";
-      case "secondary":
+      case Variant.SECONDARY:
         return "tomato";
-      case "success":
+      case Variant.SUCCESS:
         return "green";
-      case "info":
+      case Variant.INFO:
         return "blue";
-      case "warning":
+      case Variant.WARNING:
         return "yellow";
-      case "danger":
+      case Variant.DANGER:
         return "red";
-      case "disabled":
+      case Variant.DISABLED:
         return "#f1f1f1";
       default:
         return "grey";
@@ -26,19 +26,19 @@ export const TextColor = css`
 export const BtnTextColor = css`
   color: ${(props) => {
     switch (props.variant) {
-      case "primary":
+      case Variant.PRIMARY:
         return "#f1f1f1";
-      case "secondary":
+      case Variant.SECONDARY:
         return "#f1f1f1";
-      case "success":
+      case Variant.SUCCESS:
         return "#f1f1f1";
-      case "info":
+      case Variant.INFO:
         return "#f1f1f1";
-      case "warning":
+      case Variant.WARNING:
         return "green";
-      case "danger":
+      case Variant.DANGER:
         return "#f1f1f1";
-      case "disabled":
+      case Variant.DISABLED:
         return "grey";
       default:
         return "#f1f1f1";
@@ -49,19 +49,19 @@ export const BtnTextColor = css`
 export const BorderColor = css`
   border-color: ${(props) => {
     switch (props.variant) {
-      case "primary":
+      case Variant.PRIMARY:
         return "palevioletred";
-      case "secondary":
+      case Variant.SECONDARY:
         return "tomato";
-      case "success":
+      case Variant.SUCCESS:
         return "green";
-      case "info":
+      case Variant.INFO:
         return "blue";
-      case "warning":
+      case Variant.WARNING:
         return "yellow";
-      case "danger":
+      case Variant.DANGER:
         return "red";
-      case "disabled":
+      case Variant.DISABLED:
         return "#f1f1f1";
       default:
         return "grey";
@@ -72,19 +72,19 @@ export const BorderColor = css`
 export const BgColor = css`
   background-color: ${(props) => {
     switch (props.variant) {
-      case "primary":
+      case Variant.PRIMARY:
         return "palevioletred";
-      case "secondary":
+      case Variant.SECONDARY:
         return "tomato";
-      case "success":
+      case Variant.SUCCESS:
         return "green";
-      case "info":
+      case Variant.INFO:
         return "blue";
-      case "warning":
+      case Variant.WARNING:
         return "yellow";
-      case "danger":
+      case Variant.WARNING:
         return "red";
-      case "disabled":
+      case Variant.DISABLED:
         return "#f1f1f1";
       default:
         return "grey";
@@ -95,19 +95,19 @@ export const BgColor = css`
 export const BgBtnHoverColor = css`
   background-color: ${(props) => {
     switch (props.variant) {
-      case "primary":
+      case Variant.PRIMARY:
         return "#e59ab3";
-      case "secondary":
+      case Variant.SECONDARY:
         return "#ff7d66";
-      case "success":
+      case Variant.SUCCESS:
         return " #00b300";
-      case "info":
+      case Variant.INFO:
         return "#4d4dff";
-      case "warning":
+      case Variant.WARNING:
         return "#ffff99";
-      case "danger":
+      case Variant.DANGER:
         return "#ff8080";
-      case "disabled":
+      case Variant.DISABLED:
         return "none";
       default:
         return "grey";
@@ -117,6 +117,29 @@ export const BgBtnHoverColor = css`
 
 export const FontSize = css`
   font-size: var(--font-size-default);
+`;
+
+export const Padding = css`
+  padding: ${({ size, theme }) => {
+    switch (size) {
+      case Size.XS:
+        return "2px 6px";
+      case Size.SM:
+        return "5px 10px";
+      case Size.MD:
+        return `${theme.spacing.spaceSm} ${theme.spacing.spaceMd}`;
+      case Size.LG:
+        return "#4d4dff";
+      case Size.XL:
+        return "#ffff99";
+      case Size.XXL:
+        return "#ff8080";
+      case Size.XXXL:
+        return "none";
+      default:
+        return "grey";
+    }
+  }};
 `;
 
 export const CalcColumns540 = css`

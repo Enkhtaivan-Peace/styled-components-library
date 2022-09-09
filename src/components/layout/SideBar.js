@@ -16,6 +16,7 @@ const SideBar = () => {
         <Menu href="/typography" text="Бичиг үсэг" />
         <Menu href="/grid" text="Грид" />
         <Menu href="/modal" text="модаль" />
+        <Menu href="/form" text="Form" />
       </Column>
     </Sidebar>
   );

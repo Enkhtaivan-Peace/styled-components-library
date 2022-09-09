@@ -1,5 +1,6 @@
 import styled, { css } from "styled-components";
 import {
+  Padding,
   TextColor,
   BorderColor,
   BgColor,
@@ -174,4 +175,19 @@ export const ModalBody = styled.div`
 `;
 export const ModalFooter = styled.div`
   padding: 10px;
+`;
+
+/**form**/
+export const Formcss = styled.form`
+  /* width: ${({ width }) => (width ? width : "30")}%; */
+  background: #f1f1f1;
+`;
+export const InputCss = styled.input`
+  ${FontSize}
+  ${Padding}
+  border: 1px solid;
+  ${BorderColor}
+  &:focus {
+    outline: 0;
+  }
 `;

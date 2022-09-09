@@ -1,6 +1,12 @@
 import React from "react";
 import { useRoutes } from "react-router-dom";
-import { ButtonPage, TypographyPage, GridPage, ModalPage } from "../pages";
+import {
+  ButtonPage,
+  TypographyPage,
+  GridPage,
+  ModalPage,
+  FormPage,
+} from "../pages";
 const MainRouters = () => {
   const routes = [
     {
@@ -18,6 +24,10 @@ const MainRouters = () => {
     {
       path: "/modal",
       element: <ModalPage />,
+    },
+    {
+      path: "/form",
+      element: <FormPage />,
     },
   ];
 

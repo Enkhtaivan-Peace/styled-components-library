@@ -1,22 +1,30 @@
 import React from "react";
 import { OutlineBtnCss, BgBtnCss, ElegantBtnCss } from "styles/elements";
 
-const Button = ({ text, variant, outline, onClick }) => {
+const Button = ({ submit, text, variant, outline, onClick }) => {
   if (outline)
     return (
-      <OutlineBtnCss variant={variant} onClick={onClick}>
+      <OutlineBtnCss
+        type={submit && "submit"}
+        variant={variant}
+        onClick={onClick}
+      >
         {text}
       </OutlineBtnCss>
     );
   return (
-    <BgBtnCss onClick={onClick} variant={variant}>
+    <BgBtnCss type={submit && "submit"} onClick={onClick} variant={variant}>
       {text}
     </BgBtnCss>
   );
 };
 
-export const ElegantBtn = ({ text, onClick }) => {
-  return <ElegantBtnCss onClick={onClick}>{text}</ElegantBtnCss>;
+export const ElegantBtn = ({ submit, text, onClick }) => {
+  return (
+    <ElegantBtnCss type={submit && "submit"} onClick={onClick}>
+      {text}
+    </ElegantBtnCss>
+  );
 };
 
 export default Button;

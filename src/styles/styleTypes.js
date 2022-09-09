@@ -7,3 +7,13 @@ export const Variant = {
   DANGER: "danger",
   DISABLED: "disabled",
 };
+
+export const Size = {
+  XS: "xs",
+  SM: "sm",
+  MD: "dm",
+  LG: "lg",
+  XL: "xl",
+  XXL: "xxl",
+  XXXL: "xxxl",
+};

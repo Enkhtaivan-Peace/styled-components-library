@@ -15,6 +15,10 @@ export const Container = styled.div`
     padding: 0 30px;
   } */
 `;
+
+export const Col = styled.div`
+  width: ${({ width }) => (width ? width : "100")}%;
+`;
 export const Flex = styled.div`
   display: flex;
   ${({ between }) => {
