@@ -15,6 +15,17 @@ export const Container = styled.div`
     padding: 0 30px;
   } */
 `;
+export const Flex = styled.div`
+  display: flex;
+  ${({ between }) => {
+    return (
+      between &&
+      css`
+        justify-content: space-between;
+      `
+    );
+  }};
+`;
 
 export const Row = styled.div`
   display: flex;

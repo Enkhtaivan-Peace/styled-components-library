@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { OverLay } from "styles/elements";
+import { FcAddDatabase, FcFullTrash, FcEditImage } from "react-icons/fc";
 import Button from "../Button";
 import MainModal from "./mainModal";
 import { useGlobalModalContext } from "./modalContext";
@@ -14,8 +14,9 @@ export const CreateModal = () => {
     <MainModal
       variant={"create"}
       title="Create modal"
-      isOpen={true}
+      isCloseBtn
       onClose={handleModalToggle}
+      icon={<FcAddDatabase size={"md"} />}
       actions={[
         <Button
           text="confirm"
@@ -44,10 +45,10 @@ export const UpdateModal = () => {
   };
   return (
     <MainModal
-      variant={"create"}
+      variant={"update"}
       title="Update modal"
-      isOpen={true}
       onClose={handleModalToggle}
+      icon={<FcEditImage size={"small"} />}
       actions={[
         <Button
           text="confirm"
@@ -81,6 +82,7 @@ export const DeleteModal = () => {
       title="Delete modal"
       isOpen={true}
       onClose={handleModalToggle}
+      icon={<FcFullTrash size={"md"} />}
       actions={[
         <Button
           text="confirm"

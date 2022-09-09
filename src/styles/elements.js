@@ -64,6 +64,13 @@ export const ElegantBtnCss = styled(ButtonCss)`
   }
 `;
 
+export const CleanButton = styled.button`
+  border: none;
+  background: none;
+  outline: none;
+  cursor: pointer;
+`;
+
 export const TitleCss = styled.h4`
   ${(props) =>
     props.xs &&
