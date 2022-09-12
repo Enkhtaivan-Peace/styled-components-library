@@ -180,7 +180,7 @@ export const ModalFooter = styled.div`
 /**form**/
 export const Formcss = styled.form`
   /* width: ${({ width }) => (width ? width : "30")}%; */
-  background: #f1f1f1;
+  background: #edece8;
 `;
 export const InputCss = styled.input`
   ${FontSize}

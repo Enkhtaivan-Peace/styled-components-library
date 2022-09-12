@@ -63,6 +63,7 @@ export const BorderColor = css`
         return "red";
       case Variant.DISABLED:
         return "#f1f1f1";
+      case "isError":
       default:
         return "grey";
     }

@@ -1,6 +1,6 @@
 import React from "react";
 import { TitleCss, TextCss, LabelCss } from "styles/elements";
-
+import { Variant } from "styles/styleTypes";
 export const Title = ({
   variant,
   italic,
@@ -70,4 +70,12 @@ export const LargeText = ({ italic, text, variant }) => {
 
 export const Label = ({ text, variant }) => {
   return <LabelCss variant={variant}>{text}</LabelCss>;
+};
+
+export const ErrorMsg = ({ text, italic }) => {
+  return (
+    <TextCss italic={italic} variant={Variant.DANGER}>
+      {text}
+    </TextCss>
+  );
 };

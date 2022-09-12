@@ -1,5 +1,6 @@
 import React from "react";
 import { OutlineBtnCss, BgBtnCss, ElegantBtnCss } from "styles/elements";
+import { Variant } from "styles/styleTypes";
 
 const Button = ({ submit, text, variant, outline, onClick }) => {
   if (outline)
@@ -8,18 +9,24 @@ const Button = ({ submit, text, variant, outline, onClick }) => {
         type={submit && "submit"}
         variant={variant}
         onClick={onClick}
+        disabled={variant === Variant.DISABLED ? true : false}
       >
         {text}
       </OutlineBtnCss>
     );
   return (
-    <BgBtnCss type={submit && "submit"} onClick={onClick} variant={variant}>
+    <BgBtnCss
+      disabled={variant === Variant.DISABLED ? true : false}
+      type={submit && "submit"}
+      onClick={onClick}
+      variant={variant}
+    >
       {text}
     </BgBtnCss>
   );
 };
 
-export const ElegantBtn = ({ submit, text, onClick }) => {
+export const ElegantBtn = ({ submit, text, onClick, disabled }) => {
   return (
     <ElegantBtnCss type={submit && "submit"} onClick={onClick}>
       {text}

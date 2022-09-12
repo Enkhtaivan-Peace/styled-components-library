@@ -50,7 +50,7 @@ export const UpdateModal = () => {
       variant={"update"}
       title="Update modal"
       onClose={handleModalToggle}
-      icon={<FcEditImage size={"small"} />}
+      icon={<FcEditImage size={"sm"} />}
       actions={[
         <Button
           text="confirm"

@@ -1,8 +1,11 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import styled from "styled-components";
 import { Variant } from "styles/styleTypes";
 import Input from "../Input";
-import { Label } from "../Typography";
+import { ErrorMsg, Label } from "../Typography";
+import { useFormContext } from "react-hook-form";
+import Button from "../Button";
+
 const FormRowCss = styled.div`
   display: flex;
   flex-direction: column;
@@ -24,6 +27,9 @@ const FormLabel = styled.div`
 const FormField = styled.div``;
 const FormRow = (props) => {
   const { desc, inputName, inputType, label } = props;
+  const { formState } = useFormContext();
+  const { errors } = formState;
+
   return (
     <FormRowCss>
       <FormLabel>
@@ -35,6 +41,7 @@ const FormRow = (props) => {
           inputName={inputName}
           inputType={inputType}
         />
+        <ErrorMsg text={errors[inputName] && errors[inputName].message} />
       </FormField>
     </FormRowCss>
   );

@@ -1,16 +1,20 @@
 import React, { useEffect } from "react";
 import { UseFormReturn } from "react-hook-form";
-export const useFormHook = (methods, edit = false, defaultValue = null) => {
+export const useFormHook = (
+  formFields,
+  methods,
+  edit = false,
+  defaultValue = null
+) => {
   const {
     reset,
     watch,
     getValues,
-    handleSubmit,
+    isValid,
     formState: { errors },
   } = methods;
 
   const [usernameLength, setUserNameLength] = React.useState(0);
-  watch("user_name");
   const userNameInputVal = getValues("user_name");
   console.log(`values: `, userNameInputVal?.split("")?.length);
 
@@ -22,7 +26,8 @@ export const useFormHook = (methods, edit = false, defaultValue = null) => {
   useEffect(() => {
     edit && defaultValue && reset(defaultValue);
   }, [defaultValue]);
-  return {};
+
+  return { getValues, isValid, watch };
 };
 
 export default useFormHook;
