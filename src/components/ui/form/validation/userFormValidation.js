@@ -23,5 +23,7 @@ const userFormValidation = yup.object().shape({
     .string()
     .required("заавал оуулах ёстой")
     .oneOf([yup.ref("password")], "Нууц үгнүүд хоорондоо таарахгүй байна"),
+  gender: yup.string().required("заавал оуулах ёстой"),
+  activePerson: yup.bool().oneOf([true], "Checkbox songooroi"),
 });
 export default userFormValidation;

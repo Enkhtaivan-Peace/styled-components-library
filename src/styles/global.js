@@ -44,5 +44,8 @@ const GlobalStyle = createGlobalStyle`
     .active{
         background-color: #baa05f;
     }
+    input, select{
+        min-width: 250px;
+    }
 `;
 export default GlobalStyle;

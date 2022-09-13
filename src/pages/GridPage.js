@@ -1,8 +1,9 @@
 import React from "react";
 import Grid from "components/ui/Grid";
+import Col from "components/ui/Col";
 import Box from "components/ui/Box";
 import { Title } from "components/ui/Typography";
-import { Absolute, Center, Container, Parent } from "styles/layout";
+import { Absolute, Center, Container, Parent, Flex } from "styles/layout";
 const GridPage = () => {
   return (
     <>

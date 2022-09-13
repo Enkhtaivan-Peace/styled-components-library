@@ -16,19 +16,10 @@ export const Container = styled.div`
   } */
 `;
 
-export const Col = styled.div`
-  width: ${({ width }) => (width ? width : "100")}%;
-`;
-export const Flex = styled.div`
-  display: flex;
-  ${({ between }) => {
-    return (
-      between &&
-      css`
-        justify-content: space-between;
-      `
-    );
-  }};
+export const ColCss = styled.div`
+  position: relative;
+  flex-wrap: wrap;
+  flex-basis: 0.5;
 `;
 
 export const Row = styled.div`
@@ -79,6 +70,18 @@ export const MainPages = styled.main`
   width: 100%;
   height: 100vh;
   overflow-y: scroll;
+`;
+export const Flex = styled.div`
+  display: flex;
+  gap: ${({ gap }) => (gap ? gap : "0")}px;
+  ${({ between }) => {
+    return (
+      between &&
+      css`
+        justify-content: space-between;
+      `
+    );
+  }};
 `;
 
 export const GridCss = styled.div`
