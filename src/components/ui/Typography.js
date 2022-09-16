@@ -13,6 +13,7 @@ export const Title = ({
   xl,
   xxl,
   xxxl,
+  str
 }) => {
   return (
     <TitleCss
@@ -27,43 +28,43 @@ export const Title = ({
       xxl={xxl}
       xxxl={xxxl}
     >
-      {text}
+      { str ? text.substring(0, str) +' ...'  : text}
     </TitleCss>
   );
 };
 
-export const Text = ({ italic, text, fontSize, variant }) => {
+export const Text = ({ italic, text, fontSize, variant, str }) => {
   return (
     <TextCss italic={italic} variant={variant} fontSize={fontSize}>
-      {text}
+     { str ? text.substring(0, str) +' ...'  : text}
     </TextCss>
   );
 };
-export const TinyText = ({ italic, text, variant }) => {
+export const TinyText = ({ italic, text, variant,str }) => {
   return (
     <TextCss italic={italic} variant={variant} xs>
-      {text}
+      { str ? text.substring(0, str) +' ...'  : text}
     </TextCss>
   );
 };
-export const SmallText = ({ italic, text, variant }) => {
+export const SmallText = ({ italic, text, variant, str }) => {
   return (
     <TextCss italic={italic} variant={variant} sm>
-      {text}
+        { str ? text.substring(0, str) +' ...'  : text}
     </TextCss>
   );
 };
-export const MediumText = ({ italic, text, variant }) => {
+export const MediumText = ({ italic, text, variant,str }) => {
   return (
     <TextCss italic={italic} variant={variant} md>
-      {text}
+     { str ? text.substring(0, str) +' ...'  : text}
     </TextCss>
   );
 };
-export const LargeText = ({ italic, text, variant }) => {
+export const LargeText = ({ italic, text, variant,str }) => {
   return (
     <TextCss italic={italic} variant={variant} lg>
-      {text}
+     { str ? text.substring(0, str) +' ...'  : text}
     </TextCss>
   );
 };

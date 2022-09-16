@@ -1,7 +1,9 @@
 import React from "react";
-import Button, { ElegantBtn } from "components/ui/Button";
+import Button, { ElegantBtn, IconBtn } from "components/ui/Button";
 import { Row } from "styles/layout";
 import { Variant } from "styles/styleTypes";
+import { FiPlus } from "react-icons/fi";
+
 export const ButtonPage = () => {
   return (
     <>
@@ -30,6 +32,10 @@ export const ButtonPage = () => {
       <div>Elegant Buttons:</div>
       <Row>
         <ElegantBtn text="elegant button" />
+      </Row>
+      <div>Icon Button:</div>
+      <Row>
+        <IconBtn icon={<FiPlus />} />
       </Row>
     </>
   );

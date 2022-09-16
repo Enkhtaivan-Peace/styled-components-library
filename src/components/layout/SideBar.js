@@ -17,6 +17,8 @@ const SideBar = () => {
         <Menu href="/grid" text="Грид" />
         <Menu href="/modal" text="модаль" />
         <Menu href="/form" text="Form" />
+        <Menu href="/list" text="List" />
+        <Menu href="/image" text="Image" />
       </Column>
     </Sidebar>
   );

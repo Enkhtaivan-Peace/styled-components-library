@@ -6,6 +6,8 @@ import {
   GridPage,
   ModalPage,
   FormPage,
+  ListPage,
+  ImagePage
 } from "../pages";
 const MainRouters = () => {
   const routes = [
@@ -29,6 +31,14 @@ const MainRouters = () => {
       path: "/form",
       element: <FormPage />,
     },
+    {
+      path: "/list",
+      element: <ListPage />,
+    },
+    {
+      path: "/image",
+      element: <ImagePage />
+    }
   ];
 
   const mainRouters = useRoutes(routes);

@@ -73,7 +73,9 @@ export const MainPages = styled.main`
 `;
 export const Flex = styled.div`
   display: flex;
+  flex-direction: column;
   gap: ${({ gap }) => (gap ? gap : "0")}px;
+
   ${({ between }) => {
     return (
       between &&
@@ -82,27 +84,31 @@ export const Flex = styled.div`
       `
     );
   }};
+  ${({ yCenter }) => {
+    return (
+      yCenter &&
+      css`
+        align-items: center;
+      `
+    );
+  }};
+  ${({ xCenter }) => {
+    return (
+      xCenter &&
+      css`
+        justify-content: center;
+      `
+    );
+  }};
+  @media(min-width: 580px){
+    flex-direction: row;
+  }
 `;
 
 export const GridCss = styled.div`
   display: grid;
   gap: ${({ gap }) => (gap ? gap : "0")}px;
-  grid-template-columns: repeat(1, 1fr);
-  @media (min-width: 540px) {
-    ${CalcColumns540}
-  }
-  @media (min-width: 768px) {
-    ${CalcColumns768}
-  }
-  @media (min-width: 960px) {
-    ${CalcColumns960}
-  }
-  @media (min-width: 1180px) {
-    ${CalcColumns1180}
-  }
-  @media (min-width: 1300px) {
-    ${CalcColumns1300}
-  }
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
 `;
 export const Parent = styled.div`
   width: 600px;

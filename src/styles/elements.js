@@ -2,6 +2,7 @@ import styled, { css } from "styled-components";
 import {
   Padding,
   TextColor,
+  Border,
   BorderColor,
   BgColor,
   BtnTextColor,
@@ -20,10 +21,14 @@ export const ButtonCss = styled.button`
 
 export const OutlineBtnCss = styled(ButtonCss)`
   ${TextColor}
+  ${Border}
   ${BorderColor}
   ${FontSize}
   cursor: ${({ variant }) => variant === "disabled" && "no-drop"};
   background: transparent;
+  &:focus {
+    outline: none;
+  }
 `;
 
 export const BgBtnCss = styled(ButtonCss)`
@@ -62,6 +67,18 @@ export const ElegantBtnCss = styled(ButtonCss)`
   }
   &:hover {
     color: #fff;
+  }
+`;
+
+export const TransparentBtn = styled(ButtonCss)`
+  color: ${({ color }) => (color ? color : "initial")};
+  ${FontSize}
+  border: none;
+  border-radius: 200px;
+  cursor: ${({ variant }) => variant === "disabled" && "no-drop"};
+  background: none;
+  &:focus {
+    outline: none;
   }
 `;
 
@@ -255,4 +272,20 @@ export const CheckBoxCss = styled.input`
       transition: 0.2s;
     }
   }
+`;
+
+export const ImageCss = styled.img`
+  width: ${({ width }) => (width ? `${width}px` : "100%")};
+  aspect-ratio: 16/9;
+  object-fit: cover;
+`;
+
+export const OvalCss = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-oval);
+  height: var(--space-oval);
+  border-radius: 100px;
+  background: ${({ bg }) => (bg ? bg : "none")};
 `;

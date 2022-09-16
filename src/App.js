@@ -8,6 +8,8 @@ import { lightTheme } from "styles/theme";
 import GlobalModal from "components/ui/modal/modalContext";
 function App() {
   const [theme] = useState(lightTheme);
+
+  console.log(`theme`,theme)
   return (
     <ThemeProvider theme={theme}>
       <GlobalModal>

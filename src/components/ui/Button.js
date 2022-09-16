@@ -1,5 +1,10 @@
 import React from "react";
-import { OutlineBtnCss, BgBtnCss, ElegantBtnCss } from "styles/elements";
+import {
+  TransparentBtn,
+  OutlineBtnCss,
+  BgBtnCss,
+  ElegantBtnCss,
+} from "styles/elements";
 import { Variant } from "styles/styleTypes";
 
 const Button = ({ submit, text, variant, outline, onClick }) => {
@@ -32,6 +37,10 @@ export const ElegantBtn = ({ submit, text, onClick, disabled }) => {
       {text}
     </ElegantBtnCss>
   );
+};
+
+export const IconBtn = ({ icon, color }) => {
+  return <TransparentBtn color={color}>{icon}</TransparentBtn>;
 };
 
 export default Button;

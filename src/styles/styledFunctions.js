@@ -45,7 +45,16 @@ export const BtnTextColor = css`
     }
   }};
 `;
-
+export const Border = css`
+  border: ${({ variant }) => {
+    switch (variant) {
+      case "icon":
+        return "none";
+      default:
+        return "1px solid";
+    }
+  }};
+`;
 export const BorderColor = css`
   border-color: ${(props) => {
     switch (props.variant) {
@@ -63,7 +72,8 @@ export const BorderColor = css`
         return "red";
       case Variant.DISABLED:
         return "#f1f1f1";
-      case "isError":
+      case "icon":
+        return "none";
       default:
         return "grey";
     }
@@ -149,16 +159,30 @@ export const CalcColumns540 = css`
       switch (childElements) {
         case 12:
           return childElements / 6;
+        case 11:
+          return childElements / 6;  
         case 10:
           return childElements / 5;
+        case 9:
+          return childElements / 5;  
         case 8:
+          return childElements / 4;
+        case 7:
           return childElements / 4;
         case 6:
           return childElements / 3;
+        case 5:
+          return childElements / 3;
         case 4:
           return childElements / 2;
-        default:
+        case 3:
+          return childElements / 2;  
+        case 2:
+          return childElements;  
+        case 1:
           return childElements;
+        default:
+          return 2;
       }
     }},
     1fr
@@ -170,16 +194,30 @@ export const CalcColumns768 = css`
       switch (childElements) {
         case 12:
           return childElements / 3;
+        case 11:
+          return childElements / 3;  
         case 10:
+          return childElements / 2;
+        case 9:
           return childElements / 2;
         case 8:
           return childElements / 2;
+        case 7:
+          return childElements / 2;
         case 6:
           return childElements / 3;
+        case 5:
+          return childElements / 3;  
         case 4:
           return childElements / 2;
-        default:
-          return childElements;
+        case 3:
+          return childElements;  
+        case 2:
+          return childElements;  
+        case 1:
+          return childElements;  
+          default:
+          return 4;
       }
     }},
     1fr
@@ -194,14 +232,26 @@ export const CalcColumns960 = css`
           return childElements / 2;
         case 10:
           return childElements / 2;
+        case 9:
+          return childElements /2;
         case 8:
           return childElements / 2;
+        case 7:
+          return childElements / 2;  
         case 6:
           return childElements / 2;
+        case 5:
+          return childElements /2;  
         case 4:
           return childElements;
+        case 3:
+          return childElements;  
+        case 2:
+          return childElements; 
+        case 1:
+          return childElements;         
         default:
-          return childElements;
+          return 6;
       }
     }},
     1fr
@@ -221,8 +271,14 @@ export const CalcColumns1180 = css`
           return childElements / 2;
         case 4:
           return childElements;
-        default:
+        case 3:
           return childElements;
+        case 2: 
+          return childElements;  
+        case 1: 
+          return childElements;  
+        default:
+          return 4;
       }
     }},
     1fr
@@ -230,14 +286,8 @@ export const CalcColumns1180 = css`
 `;
 export const CalcColumns1300 = css`
   grid-template-columns: repeat(
-    ${({ childElements }) => {
-      switch (childElements) {
-        case 12:
-          return childElements;
-        default:
-          return childElements;
-      }
-    }},
-    1fr
+    auto-fill
+    ,
+     minmax(150px, 1fr)
   );
 `;

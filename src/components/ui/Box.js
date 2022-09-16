@@ -2,10 +2,16 @@ import React from "react";
 import styled from "styled-components";
 const BoxCss = styled.div`
   height: fit-content;
-  background-color: #e3c540;
+  background-color: ${({bg}) => bg ? bg : "transparent"};
+
 `;
-const Box = () => {
-  return <BoxCss>Box</BoxCss>;
+const Box = ({bg}) => {
+  return <BoxCss bg={bg}>Box</BoxCss>;
 };
+
+
+export const Item = ({children}) =>{
+  return <BoxCss>{children}</BoxCss>
+}
 
 export default Box;

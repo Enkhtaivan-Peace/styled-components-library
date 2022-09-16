@@ -24,8 +24,9 @@ const GlobalStyle = createGlobalStyle`
         --font-size-xxl:clamp(1rem, 0.775rem + 0.75vw, 1.375rem); // min: 16px max:22px
         --font-size-xxxl:clamp(1.125rem, 0.9rem + 0.75vw, 1.5rem); // min: 18px max:24px
 
-        --space-sm: clamp(0.3125rem, 0.125rem + 0.625vw, 0.625rem); //min: 5px max:10px;
-        --space-md: clamp(0.625rem, 0.25rem + 1.25vw, 1.25rem); // min-10px max-20px
+        --space-sm: ${props => props.theme.spacing.spaceSm}; //min: 5px max:10px;
+        --space-md: ${props => props.theme.spacing.spaceMd}; // min-10px max-20px
+        --space-oval: ${props => props.theme.spacing.spaceOval};
         --transition: .3s;  
     }
     *{
